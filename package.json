@@ -1,5 +1,5 @@
 {
-  "name": "jsflp",
+  "name": "@xiaoxianthis/jsflp",
   "version": "0.1.0",
   "description": "FL Studio project file (.flp) parser for Node.js & browsers. A high-fidelity TypeScript port of PyFLP.",
   "license": "GPL-3.0",
@@ -24,6 +24,7 @@
     "dist",
     "src",
     "README.md",
+    "README.zh-CN.md",
     "LICENSE",
     "CHANGELOG.md"
   ],

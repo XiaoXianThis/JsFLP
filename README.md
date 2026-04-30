@@ -1,6 +1,9 @@
 # jsflp
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![npm](https://img.shields.io/npm/v/@xiaoxianthis/jsflp)](https://www.npmjs.com/package/@xiaoxianthis/jsflp)
+
+[中文文档](./README.zh-CN.md)
 
 **A high-fidelity FL Studio project file (`.flp`) parser and serialiser for Node.js & browsers.**
 
@@ -28,13 +31,13 @@ modern browser.
 ## Installation
 
 ```bash
-npm install jsflp
+npm install @xiaoxianthis/jsflp
 ```
 
 ## Usage (Node.js)
 
 ```ts
-import { parseFile, saveFile } from "jsflp/node";
+import { parseFile, saveFile } from "@xiaoxianthis/jsflp/node";
 
 const project = await parseFile("/path/to/song.flp");
 
@@ -66,7 +69,7 @@ await saveFile(project, "/path/to/output.flp");
 ## Usage (Browser / framework-agnostic)
 
 ```ts
-import { parse, save } from "jsflp";
+import { parse, save } from "@xiaoxianthis/jsflp";
 
 const buf = new Uint8Array(await file.arrayBuffer());
 const project = parse(buf);
