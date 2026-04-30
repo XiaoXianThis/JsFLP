@@ -1,0 +1,13 @@
+PyFLP/
+tests/
+node_modules/
+coverage/
+.github/
+.vscode/
+.idea/
+tsconfig*.json
+tsup.config.ts
+vitest.config.ts
+*.tsbuildinfo
+.gitignore
+.editorconfig
